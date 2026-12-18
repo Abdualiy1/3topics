@@ -45,7 +45,7 @@ val flatList = List(size = 30)
 
 @Composable
 fun FlatCard(house: FlatModel) {
-    Card(modifier = Modifier.fillMaxSize().padding(16.dp).clickable()) {
+    Card(modifier = Modifier.fillMaxSize().padding(16.dp)) {
         Row{
             AsyncImage(
                 house.image,

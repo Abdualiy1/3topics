@@ -30,7 +30,7 @@ object Home
 
 @Serializable
 data class Details(
-    val id: Int
+    var id: Int
 )
 
 @Composable
