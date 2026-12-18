@@ -40,6 +40,8 @@ fun AppNavigation() {
         composable<Home> { HomePage() }
         composable<Details> {
 
+
+            val index = 0
             DetailsPage(id = index)
         }
 
